@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+build/
+dist/
+.pytest_cache/
+.streamlit/secrets.toml
+documentation/test_results.xml
+*.db
+dist.rar
+venv/
+*.log
